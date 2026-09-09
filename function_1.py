@@ -160,3 +160,10 @@ def anagram(str1,str2):
     else:
         return False
 print(anagram("race","care"))
+
+def calc_avg(a,b,c):
+    sum = a + b + c
+    avg = sum/3
+    return avg
+print(calc_avg(98,97,95))
+       
