@@ -115,4 +115,27 @@ else:
     print("Not Palindrome.")
 
 # Reverse a string using recursion.
+def reverse_string(s):
+    if len(s)<=1:
+        return s
+    return s[-1] + reverse_string(s[:-1])
+print(reverse_string("python"))
 
+# Find the maximum element in a list using recursion.
+def max_ele(lst):
+    if  len(lst) == 1:
+        return lst[0]
+    return max(lst[0], max_ele(lst[1:]))
+num = [23,45,7,90,28]
+print(max_ele(num))
+    
+# Count the number of occurrences of an element in a list using recursion.
+def count_(lst, x):
+    if len(lst) == 0:
+       return 0
+    if lst[0] == x:
+        return 1 + count_(lst[1:], x)
+    else:
+        return count_(lst[1:], x)
+num = [2, 5, 2, 8, 2, 9]
+print(count_(num, 2))
