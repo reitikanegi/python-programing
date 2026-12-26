@@ -32,10 +32,10 @@ print(factorial(5))
 
 # without recurssion
 def fact(n):
-    result = 1
+    factorial = 1
     for i in range(1,n+1):
-        result = result * i
-    return result
+        factorial = factorial * i
+    return factorial
 print(fact(5))
 
 # write a fuction to check wheather the number is prime.
@@ -160,10 +160,3 @@ def anagram(str1,str2):
     else:
         return False
 print(anagram("race","care"))
-
-def calc_avg(a,b,c):
-    sum = a + b + c
-    avg = sum/3
-    return avg
-print(calc_avg(98,97,95))
-       
