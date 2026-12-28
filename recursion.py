@@ -139,3 +139,13 @@ def count_(lst, x):
         return count_(lst[1:], x)
 num = [2, 5, 2, 8, 2, 9]
 print(count_(num, 2))
+
+def fibonacci(n):
+    if n == 0:
+        return 0
+    elif n == 1:
+        return 1
+    else:
+        return fibonacci(n-1) + fibonacci(n-2)
+for i in range(10):
+    print(fibonacci(i), end= " ")
