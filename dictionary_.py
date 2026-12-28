@@ -428,3 +428,14 @@ info = {
 print(info.items())
 for key , value in info.items():
     print(f"the value corresponding to the key {key} is {value}")
+
+ep1 = {122:24, 255:89, 567:69}
+ep2 = {546:87, 746:97}
+ep1.update(ep2) #update elememt of ep2 in ep2.
+print(ep1)
+ep1.pop(122) #pop a selected specific element.
+print(ep1)
+ep1.popitem() # popitem remove last items from the dictionary.
+ep1.clear()# clear the ep1 dict elements
+del ep2[546]
+print(ep2)
