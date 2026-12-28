@@ -160,3 +160,7 @@ def anagram(str1,str2):
     else:
         return False
 print(anagram("race","care"))
+
+def name(fname, mname, lname):
+    print("hello,", fname, mname, lname)
+name("Peter", "Quill", "ego")
