@@ -402,9 +402,29 @@ d = {
     "e": 20
 }
 n = {}
-for key, value in d.items():
+for key, value in d.items():    
     if value in n.values():
         continue
     else:
         n[key] = value
 print(n)
+
+info = {
+    'name': 'Karan',
+    'age': 19,
+    'eligible': True, 
+    }
+print(info)
+print(info.keys())
+print(info.values())
+for key in info.keys():
+    print(f"the value corresponding to the key {key} is {info[key]}")
+
+info = {
+    'name': 'Karan',
+    'age': 19,
+    'eligible': True, 
+    }
+print(info.items())
+for key , value in info.items():
+    print(f"the value corresponding to the key {key} is {value}")
