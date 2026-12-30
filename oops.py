@@ -68,4 +68,48 @@ s1.get_avg()
 s1.name = "ironman"
 s1.get_avg()
 
+# create Account class with 2 attributes - balance and account no
+# create methods for debit, credit and printing the balance
+class Account:
+    def __init__(self, balance, account_num):
+        self.balance = balance
+        self.account_num = account_num
+    
+    #debit method
+    def debit(self, amount):
+        self.balance -= amount
+        print("Rs.", amount, "was debited")
+        print("Total balance: ", self.get_balance())
+
+    #credit method
+    def credit(self, amount):
+        self.balance += amount
+        print("Rs.", amount, "was credited")
+        print("Total balance: ", self.get_balance())
+
+    def get_balance(self):
+        return self.balance
+ 
+
+acc1 = Account(10000, 101) 
+acc1.debit(1000)
+acc1.credit(15000)
+acc1.credit(800)
+
+
+# Password Validation Decorator
+def check_password(fn):
+    def wrapper(password):
+        if password == "Python123":
+            return fn(password)
+        else:
+            print("Incorrect password")
+    return wrapper
+        
+@check_password
+def access(password):
+    print("Access granted")
+
+access("Python123")
+access("abc123")
 
