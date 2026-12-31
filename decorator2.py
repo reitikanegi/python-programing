@@ -13,7 +13,6 @@ def limit_calls(fn):
 @limit_calls
 def greet():
     print("Hello")
-
 greet()
 greet()
 greet()
