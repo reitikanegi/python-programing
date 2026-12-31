@@ -59,6 +59,7 @@ for i in numbers:
     if i<=0:
         lst.append(i)
 print(lst)
+print(numbers)
 
 # Find the second largest element
 numbers = [50, 50, 40, 30]
@@ -148,7 +149,9 @@ for i in lst:
 print(empty_lst)
 
 # Print elements at even indices only.
-lst = [1, 2, 3, 4, 5, 6, 7, 8, 9]
-for idx in range(len(lst)):
-    if idx % 2 == 0:  
-        print(lst[idx])
+lst = [2, 6, 3, 9, 7, 9, 10]
+for indices in range(len(lst)):
+    if indices % 2 == 0:
+        print(lst[indices])
+
+
